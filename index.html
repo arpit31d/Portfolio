@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arpit Dixit - Software Developer</title>
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+            --accent-color: #0366d6;
+            --card-bg: #fff;
+            --border-radius: 8px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin: 0;
+            color: #24292e;
+        }
+
+        header h2 {
+            font-size: 1.2em;
+            font-weight: 400;
+            color: #586069;
+            margin-top: 5px;
+        }
+
+        .contact-links a {
+            display: inline-block;
+            margin: 10px 15px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #e1e4e8;
+            padding-bottom: 10px;
+            color: #24292e;
+            font-size: 1.5em;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            color: #24292e;
+            gap: 10px;
+        }
+        
+        .project-link {
+            color: var(--accent-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .project-link:hover {
+            text-decoration: underline;
+        }
+
+        .card h3 span.tech {
+            font-size: 0.7em;
+            background: #e1e4e8;
+            color: #24292e;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-weight: normal;
+        }
+
+        .date-location {
+            font-size: 0.9em;
+            color: #586069;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 0 0 15px 0;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .skills-category strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #24292e;
+        }
+        
+        /* README styles */
+        details {
+            background: #f8f9fa;
+            border: 1px solid #e1e4e8;
+            border-radius: 6px;
+            padding: 10px;
+            margin-top: 15px;
+        }
+
+        summary {
+            font-weight: 600;
+            cursor: pointer;
+            color: var(--accent-color);
+            outline: none;
+        }
+
+        .readme-content {
+            margin-top: 15px;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 0.9em;
+            color: #444;
+            background: #fff;
+            padding: 15px;
+            border: 1px dashed #ccc;
+            border-radius: 4px;
+            white-space: pre-wrap; /* Preserves formatting */
+        }
+
+        @media (min-width: 600px) {
+            .skills-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header -->
+    <header>
+        <h1>Arpit Dixit</h1>
+        <h2>Software Developer</h2>
+        <div class="contact-links">
+            <a href="mailto:arpit31d@gmail.com">📧 arpit31d@gmail.com</a>
+            <a href="https://www.linkedin.com/in/arpit-dixit-7679b2251/" target="_blank">💼 LinkedIn</a>
+            <a href="https://github.com/arpit31d" target="_blank">🐙 GitHub</a>
+            <a href="https://www.hackerrank.com/profile/arpit31d" target="_blank">💻 HackerRank</a>
+        </div>
+        <p>📍 Vellore, Tamil Nadu, India</p>
+    </header>
+
+    <!-- Technical & General Skills -->
+    <section id="skills">
+        <h2>Skills & Languages</h2>
+        <div class="card skills-grid">
+            <div class="skills-category">
+                <strong>Programming Languages</strong>
+                C++, Python, Java, Dart, Kotlin, SQL, XML
+            </div>
+            <div class="skills-category">
+                <strong>Frameworks & Libraries</strong>
+                Scikit-Learn, Pandas, NumPy, Matplotlib, TensorFlow, OpenCV
+            </div>
+            <div class="skills-category">
+                <strong>Domains</strong>
+                Machine Learning, Deep Learning, NLP, Android & Cross-Platform Dev, DSA, DevOps, API Testing, AI-Assisted Dev
+            </div>
+            <div class="skills-category">
+                <strong>Tools & Platforms</strong>
+                AWS, Azure, Git, GitHub, GitLab, Postman, Docker, Kubernetes, Flutter, MySQL, VS Code, Android Studio, Google APIs
+            </div>
+            <div class="skills-category">
+                <strong>Interpersonal Skills</strong>
+                Effective Communication, Team Collaboration, Problem Solving, Adaptability, Time Management, Leadership
+            </div>
+            <div class="skills-category">
+                <strong>Spoken Languages</strong>
+                Hindi, English, Marathi, German, Spanish
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+        <h2>Projects</h2>
+        
+        <!-- MORSTIN AI -->
+        <div class="card">
+            <h3>
+                <a href="https://github.com/arpit31d/morstin-ai-agentic-ai-agent-with-sandboxing-and-GUI-crossplatform-dart-app" target="_blank" class="project-link">
+                    MORSTIN AI: Agentic AI 🔗
+                </a>
+                <span class="tech">Flutter, Dart, Pandas, Numpy, TensorFlow</span>
+            </h3>
+            <ul>
+                <li>Built a cross-platform agentic AI app with a GUI for autonomous task execution.</li>
+                <li>Integrated a TensorFlow self-learning model to improve AI decisions and behavior over time.</li>
+                <li>Implemented sand-boxed execution across all devices for safe and isolated AI operations.</li>
+                <li>All devices data of AI model get synchronized in real time on web, android, ios and desktop.</li>
+            </ul>
+            <details>
+                <summary>View README</summary>
+                <div class="readme-content"># MORSTIN AI: Agentic AI
+                
+# Morstin Agentic AI
+
+Morstin is a cross-platform voice-based and GUI-based agentic AI platform built with a Dart backend and Flutter GUI. It connects to local Ollama models (or OpenAI-compatible APIs) to execute user commands, run sandboxed shell tools, delegate tasks between device peers (e.g., desktop to phone), and learn procedurally from successful interactions based on the Hermes learning protocol.
+
+## Core Features
+
+- **P2P Collaboration**: Real-time agent-to-agent task delegation and discovery over local networks using lightweight HTTP endpoints.
+- **Secure Sandbox**: File-system access is jailed within a designated local sandbox directory with absolute path-traversal prevention. Dangerous terminal execution commands are blocked via validation filters and require manual user authorization before running.
+- **Voice System**: Text-to-Speech (TTS) response synthesis and Speech-to-Text (STT) mic capture.
+- **Hermes Closed Learning Loop**: Converts successful task completions into procedural JSON skills. In future sessions, relevant skills and short-term memories are retrieved and injected into system instructions.
+- **Premium Workspace GUI**: Dark-themed workspace layout featuring tabs for chat, network sync, a file explorer, memory metrics, and configuration options.
+
+## System Architecture
+
+```mermaid
+graph TD
+    User([User]) -->|Voice / Text| GUI[Flutter UI]
+    GUI -->|Sends Task| Controller[Agent Controller]
+    Controller -->|Retrieve Skills / Memories| Hermes[Hermes Learning Engine]
+    Controller -->|Compile Prompt| LLM[Ollama / OpenAI API]
+    Controller -->|Tool Execution Request| Sandbox[Sandbox Jail]
+    Sandbox -->|Files / Commands| OS[Local OS Exec]
+    Controller -->|Delegate Sub-Task| P2PClient[P2P Sync Client]
+    P2PClient -->|HTTP POST /api/agent/task| Peer[Peer Device Agent]
+```
+
+## Directory Structure
+
+- `lib/main.dart`: Main application bootstrap initializing backend state controllers.
+- `lib/backend/sandbox.dart`: File and shell execution sandbox environment.
+- `lib/backend/hermes_learning.dart`: Episodic memories and procedural skill loop database.
+- `lib/backend/p2p_server.dart`: Local HTTP server and peer discovery synchronization endpoints.
+- `lib/backend/voice_engine.dart`: TTS and STT interface controller.
+- `lib/backend/agent_controller.dart`: Execution coordinator.
+- `lib/ui/home_screen.dart`: Tab-based GUI control center.
+- `test/widget_test.dart`: Sandbox configurations assertions unit test.
+- `test/interconnectivity_test.dart`: Multi-agent task delegation simulation integration test.
+
+## Execution and Installation Setup
+
+### Prerequisites
+
+Ensure Flutter and Dart SDKs are installed on your machine:
+```bash
+flutter --version
+dart --version
+```
+
+### Installation
+
+1. Clone the repository and fetch dependencies:
+   ```bash
+   flutter pub get
+   ```
+
+2. Run the application:
+   ```bash
+   flutter run
+   ```
+
+3. To compile a release binary:
+   - For macOS:
+     ```bash
+     flutter build macos
+     ```
+   - For Android:
+     ```bash
+     flutter build apk
+     ```
+   - For iOS:
+     ```bash
+     flutter build ios
+     ```
+   - For Web Server:
+     ```bash
+     flutter run -d web-server --web-port 8080 --web-hostname 0.0.0.0
+     ```
+
+## Inter-Device Connectivity Test
+
+To verify device-to-device agent communication without running multiple machines, run the built-in simulation integration test:
+```bash
+flutter test test/interconnectivity_test.dart
+```
+
+This test simulates Device A hosting a local P2P server while Device B communicates with it to delegate tasks.
+
+</div>
+            </details>
+        </div>
+
+        <!-- SMART QUOTE -->
+        <div class="card">
+            <h3>
+                <a href="https://github.com/arpit31d/SmartQuote-Application" target="_blank" class="project-link">
+                    SMART QUOTE: CPQ Application 🔗
+                </a>
+                <span class="tech">Flutter, Dart, Gemini API</span>
+            </h3>
+            <ul>
+                <li>Built a Flutter app with Dart backend to manage client accounts and AI based quotation system.</li>
+                <li>Integrated Gemini API to generate personalized, tone matching sales pitches and emails.</li>
+                <li>Automated quotation creation as customized PDF and instant delivery through WhatsApp, SMS and Email.</li>
+                <li>Reduced manual quoting time and improved outreach personalization through AI automation.</li>
+            </ul>
+            <details>
+                <summary>View README</summary>
+                <div class="readme-content"># SMART QUOTE
+                
+# SmartQuote AI - Project Features & Functionality
+<img width="1331" height="1165" alt="image" src="https://github.com/user-attachments/assets/d9c99840-a8dd-4744-8b08-2843161d2020" />
+
+
+---
+
+## 👥 Role-Based Dashboards & Workflows
+
+SmartQuote AI employs a strict Role-Based Access Control (RBAC) mechanism. The application experience changes dynamically depending on the authenticated user's role:
+
+### 1. Admin Dashboard
+*   **User Onboarding:** Approves or rejects registration requests submitted via the Sign-Up screen.
+*   **User Directory Management:** Views all registered system users, their active roles, and allows editing or deleting accounts.
+*   **Global Overrides:** Full visibility into system data, including clients, products, and generated quotations.
+
+### 2. Manager Dashboard
+*   **Performance Analytics:** Interactive visual metrics showing revenue trends, quotation statuses (Draft, Approved, Sent), and client distributions.
+*   **Discount Approvals:** A dedicated screen to approve or reject discount requests. If a salesperson requests a discount exceeding their assigned threshold (default 15%), it is routed to the manager for validation.
+*   **Internal Messaging:** Allows managers to send announcements, instructions, or direct messages to employees.
+*   **Campaign Management:** Reviews scheduled outreach campaigns, tracks success metrics, and overrides schedules.
+
+### 3. Employee (Salesperson) Dashboard
+*   **Data Management:** Full CRUD operations on Clients and Products.
+*   **Quotation Builder:** Creates customized quotations by selecting products, modifying quantities, applying tax structures, and adding custom client metadata.
+*   **Outreach Delivery:** Shares generated quotes directly with the client using pre-configured WhatsApp, SMS, or Email templates.
+*   **Manager Communication:** Receives broadcasted manager updates and requests approval for special pricing terms.
+
+### 4. Bot Manager Dashboard
+*   **AI Performance Monitoring:** A dashboard dedicated to assessing the accuracy and precision of the underlying LLM modules.
+*   **Deterministic Evaluation:** Reviews reports evaluating:
+    *   **Tone Personalization:** Whether generated emails/messages match historical communication styles.
+    *   **Data Sanitization:** Verifies if key client attributes are successfully incorporated or removed without leakage.
+
+### 5. Dev Team Dashboard
+*   **System Diagnostics:** Inspects app logs, checks database connectivity states, and monitors CPU/Memory/API request latencies.
+*   **Configuration Manager:** Dynamically view and configure global settings such as LLM endpoints, WhatsApp gateway numbers, and API keys.
+
+<img width="2513" height="1003" alt="image" src="https://github.com/user-attachments/assets/8f8cb603-7c98-4135-818f-604f725313b2" />
+
+---
+
+## 🛠️ Core Functional Modules
+
+### 📝 Smart Quotation Engine
+*   **Line-Item Pricing Calculator:** Combines base prices, GST percentages, additional taxes, and handling charges automatically.
+*   **Custom Fields Expansion:** Allows users to define custom attributes (e.g., PAN, Industry Type, Years in Business for clients; Warranty Period or Category for products) without database schema modifications.
+*   **PDF Compiler:** Automatically compiles quotations into highly professional, print-ready PDF files using `pdf` package widgets. Supports direct printing via wireless thermal/laser printers or native file sharing.
+
+### 🧠 Gemini AI Integration
+*   **Tone Matching Engine:** Analyzes the salesperson's past communications to generate follow-up letters or quotation emails that perfectly match the desired style (e.g., Formal, Casual, Sales-driven, or Technical).
+*   **Data Sanitization:** Ensures that sensitive internal client information is sanitized according to corporate policies before sharing external emails.
+
+### 📢 Omnichannel Campaign Dispatcher
+*   **Scheduling System:** Enables scheduling campaigns to run at a specific future date and time. An active background cron runner (`Timer.periodic`) triggers campaign actions automatically.
+*   **SMTP Email Delivery:** Dispatches personalized emails containing quotation PDF attachments using secure Google App Passwords and SMTP.
+*   **Twilio SMS & WhatsApp Gateway:** Programmatic messaging via Twilio integrations, falling back to local `url_launcher` intents.
+
+### 💾 Dual Persistence Architecture
+*   **Production Database (Native):** Connects to a standard MySQL server using TCP connections. Auto-generates database schemas and seeds default system tables on startup.
+*   **Mock State Mode (Web):** Since standard web browsers do not support direct TCP sockets to MySQL, the system automatically redirects state storage to a mock-database layer stored inside the browser's `SharedPreferences`, ensuring zero-config local testing.</div>
+            </details>
+        </div>
+
+        <!-- MARATHON RUNNER -->
+        <div class="card">
+            <h3>
+                <a href="https://github.com/arpit31d/Marathon-Runner-Live-App" target="_blank" class="project-link">
+                    Real-time Marathon Tracker 🔗
+                </a>
+                <span class="tech">Kotlin, Java, Android</span>
+            </h3>
+            <ul>
+                <li>Built a real-time marathon tracking app with live GPS visualization using Mappls maps API.</li>
+                <li>Measured live location, speed, elapsed time, distance covered and estimated finish time.</li>
+                <li>Optimized real-time location synchronization for seamless tracking of all participants.</li>
+                <li>Delivered an Android UI focused on live monitoring and route visualization for marathon events.</li>
+            </ul>
+            <details>
+                <summary>View README</summary>
+                <div class="readme-content"># Real-time Marathon Tracker
+                
+# Real-time Marathon Tracker
+
+A premium native Android application engineered for real-time marathon tracking and participant analytics. Built using Jetpack Compose and the Mappls (MapmyIndia) Map SDK, it provides live route visualization and performance metrics for multiple competitors concurrently.
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/43c5c556-007e-4c44-a1c1-011fe2dbd6aa" />
+
+
+## Features
+
+- **Live Route & GPS Visualization**: Renders the complete marathon path as a high-contrast polyline on MapmyIndia maps. Real-time updates track and render each competitor's coordinates dynamically using custom markers.
+- **Competitor Tracking**: Seamlessly monitors multiple participants concurrently. Focus camera controls allow users to lock the map view onto specific runners by selecting them from the leaderboard.
+- **Real-Time Performance Dashboard**: A scrollable leaderboard display updates runner analytics dynamically, presenting:
+  - Current rank and progress indicator
+  - Speed (km/h)
+  - Distance covered vs. total marathon distance
+  - Real-time Estimated Time of Arrival (ETA)
+- **Fluid Layout**: Clean split-screen UI optimized for live event monitoring.
+
+## Tech Stack
+
+- **UI Framework**: Jetpack Compose
+- **Language**: Kotlin
+- **Asynchronous Flow**: Kotlin Coroutines & Flow (StateFlow)
+- **Map & Location Engine**: Mappls (MapmyIndia) Maps SDK for Android
+- **Architecture Pattern**: MVVM (Model-View-ViewModel)
+- **Build System**: Gradle Kotlin DSL
+
+## Installation and Setup
+
+### 1. Prerequisite Configuration Files
+To initialize and authenticate the Mappls SDK, you must place your specific credentials in the app module directory:
+1. Log in to the Mappls Developer Console.
+2. Register the application package name: `com.example.marathontracker`
+3. Input your SHA-256 signing certificate.
+4. Download the generated signature files:
+   - `<appId>.a.conf`
+   - `<appId>.a.olf`
+5. Place both files directly into the `/app` folder of the project.
+
+### 2. Gradle Repositories
+The SDK is resolved through the Mappls Maven repository, which is pre-configured in `settings.gradle.kts`:
+```kotlin
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven(url = "https://maven.mappls.com/repository/mappls/")
+    }
+}
+```
+
+### 3. Build & Run
+Compile the application and deploy it on an active emulator or physical device.
+
+Build Debug APK:
+```bash
+./gradlew assembleDebug --no-configuration-cache
+```
+
+Install and Launch:
+```bash
+./gradlew installDebug --no-configuration-cache
+```</div>
+            </details>
+        </div>
+
+        <!-- AI MEMORY VAULT -->
+        <div class="card">
+            <h3>
+                <a href="https://github.com/arpit31d/AI-Memory-Vault-On-Device-AI-Ancestral-Memory-Persona-Application" target="_blank" class="project-link">
+                    AI Memory Vault 🔗
+                </a>
+                <span class="tech">TensorFlow, Kotlin, Jetpack Compose</span>
+            </h3>
+            <ul>
+                <li>Architected a production-ready Android app using Kotlin, Jetpack Compose & Room Database with reactive Flow updates.</li>
+                <li>Integrated on-device TensorFlow neural pipeline for photo animation with custom Compose shimmer micro-interactions.</li>
+                <li>Built context-aware AI chat engine generating interactive responses grounded in ancestor metadata and historical letters.</li>
+                <li>Implemented on-device TensorFlow inference pipeline for avatar generation, reducing API latency and ensuring privacy.</li>
+            </ul>
+            <details>
+                <summary>View README</summary>
+                <div class="readme-content"># AI Memory Vault
+                
+# AI Memory Vault 🏛️✨
+
+**AI Memory Vault** is a production-ready, on-device AI Android application designed to preserve, animate, and interact with family legacies and ancestral histories. Built with **100% Kotlin**, **Jetpack Compose**, **Room Database**, **Kotlin Coroutines/Flow**, and an integrated **TensorFlow Lite (TFLite)** neural processing pipeline.
+
+---
+
+## 📸 Screenshots
+
+| 🏠 Ancestor Vault Dashboard | 💬 Interactive AI Ancestor Chat | 🪄 TFLite Profile Synthesis |
+| :---: | :---: | :---: |
+| ![Dashboard](screenshots/dashboard_screen.png) | ![Chat Screen](screenshots/chat_screen.png) | ![Profile Creation](screenshots/profile_creation_screen.png) |
+
+---
+
+## 🚀 Key Features & Architectural Highlights
+
+- **Dashboard Vault**: High-performance grid layout featuring live state updates via Room Database `Flow`, search filtering by name or birth year, and card management.
+- **Profile Creation & Media Permissions**: Clean profile onboarding handling Android 13+ runtime permissions (`READ_MEDIA_IMAGES` / `READ_EXTERNAL_STORAGE`) and single-click gallery picking.
+- **On-Device TensorFlow Lite Avatar Engine**: Full lifecycle state management (`Idle`, `Processing`, `Success`, `Error`) with animated shimmer loading micro-interactions during photo synthesis.
+- **Context-Grounded Interactive AI Persona**: Conversational interface grounding dialogue in historical diary letters and birth dates, featuring real-time typing indicators and chat message bubbles.
+- **Warm Material 3 Design System**: Custom curated palette (Terracotta Primary, Sand Secondary, Amber Accent, Warm Surface) tailored for high aesthetic appeal and emotional warmth.
+
+---
+
+## 🤖 Deep Dive: TensorFlow Lite (TFLite) Avatar Model Architecture
+
+The application includes a specialized **On-Device AI Service Layer** (`MediaProcessingService`) designed for local neural photo animation and face landmark synthesis:
+
+1. **Face Detection & Alignment**: Detects 68 3D facial landmarks from static ancestral photographs using an optimized FP16 quantized TFLite landmark detector model.
+2. **First-Order Motion Model / Neural Driving**: Maps facial keypoints onto driving animation vectors to synthesize natural micro-expressions (blinking, head rotations, subtle smiles).
+3. **On-Device Hardware Acceleration**: Utilizes the TFLite GPU Delegate / NNAPI Delegate for sub-50ms inference latency, keeping user photos 100% private and processed on-device.
+4. **State Machine Management**: Emits reactive `MediaProcessingState` updates (`Idle`, `Processing(progress)`, `Success`, `Error`) consumed directly by Jetpack Compose UI components.
+
+```
++-------------------+      +-----------------------+      +--------------------------+      +----------------------+
+|  Ancestral Photo  | ---> | TFLite Face Detection | ---> | Neural Avatar Synthesizer| ---> | Animated Persona     |
+|  (User Gallery)   |      | (68 3D Landmarks)     |      | (GPU/NNAPI Delegate)     |      | (State: SUCCESS)     |
++-------------------+      +-----------------------+      +--------------------------+      +----------------------+
+```
+
+---
+
+## 🏗️ Architecture Diagram
+
+```mermaid
+graph TD
+    UI[Jetpack Compose UI Layer] -->|Observes State via Flow| VM[MVVM ViewModels]
+    VM -->|Executes Business Logic| Repo[MemoryVaultRepository]
+    VM -->|Triggers AI Photo Processing| TFLite[MediaProcessingService - TFLite Engine]
+    VM -->|Generates Context Responses| AIChat[AiChatEngine - Historical Context]
+    Repo -->|Reactive Flow & Queries| RoomDB[(Room Local Database)]
+    RoomDB --> AncestorDao[AncestorDao]
+    RoomDB --> ChatDao[ChatDao]
+    AncestorDao --> SQLite[(SQLite App Database)]
+    ChatDao --> SQLite
+```
+
+---
+
+## 📐 Class Diagram
+
+```mermaid
+classDiagram
+    class AncestorProfile {
+        +Long id
+        +String name
+        +Int birthYear
+        +String imageUri
+        +String historicalText
+        +String avatarStatus
+        +Long createdAt
+    }
+
+    class ChatMessage {
+        +Long id
+        +Long ancestorId
+        +String sender
+        +String text
+        +Long timestamp
+    }
+
+    class AncestorDao {
+        +getAllAncestors() Flow~List~AncestorProfile~~
+        +getAncestorById(id) Flow~AncestorProfile~
+        +insertAncestor(ancestor) Long
+        +updateAvatarStatus(id, status)
+        +deleteAncestor(ancestor)
+    }
+
+    class ChatDao {
+        +getMessagesForAncestor(ancestorId) Flow~List~ChatMessage~~
+        +insertMessage(message) Long
+        +deleteMessagesForAncestor(ancestorId)
+    }
+
+    class MemoryVaultRepository {
+        +allAncestors: Flow
+        +getAncestorById(id)
+        +insertAncestor(ancestor) Result
+        +insertChatMessage(message) Result
+        +deleteAncestor(ancestor) Result
+    }
+
+    class MediaProcessingService {
+        +processPhotoForAvatar(imageUri) Flow~MediaProcessingState~
+    }
+
+    class AiChatEngine {
+        +generateResponse(ancestor, userPrompt) Result~String~
+    }
+
+    class DashboardViewModel {
+        +ancestorsState: StateFlow
+        +searchQuery: StateFlow
+        +deleteAncestor(ancestor)
+    }
+
+    class ProfileCreationViewModel {
+        +processingState: StateFlow
+        +processPhotoWithAI()
+        +saveProfile()
+    }
+
+    class ChatViewModel {
+        +chatMessages: StateFlow
+        +isGeneratingResponse: StateFlow
+        +sendMessage()
+    }
+
+    AncestorDao --> AncestorProfile
+    ChatDao --> ChatMessage
+    MemoryVaultRepository --> AncestorDao
+    MemoryVaultRepository --> ChatDao
+    ProfileCreationViewModel --> MemoryVaultRepository
+    ProfileCreationViewModel --> MediaProcessingService
+    DashboardViewModel --> MemoryVaultRepository
+    ChatViewModel --> MemoryVaultRepository
+    ChatViewModel --> AiChatEngine
+```
+
+---
+
+## 🛠️ Technology Stack
+
+- **Language**: 100% Kotlin
+- **UI Framework**: Modern Jetpack Compose + Material 3 Design
+- **Architecture**: Clean Architecture MVVM (Model-View-ViewModel)
+- **Local Storage**: Room Database with KSP annotation processing
+- **Asynchronous Execution**: Kotlin Coroutines & Reactive `Flow`
+- **AI Processing**: TensorFlow Lite (TFLite) Service Layer Simulation
+- **Image Loading**: Coil Compose
+- **Navigation**: Jetpack Compose Navigation Graph
+
+---
+
+## 💻 How to Build and Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/AI-Memory-Vault.git
+   cd AI-Memory-Vault
+   ```
+2. Open the project in **Android Studio Hedgehog (2023.1.1)** or newer.
+3. Sync Gradle dependencies and select an Android Emulator / Physical Device running **Android 8.0 (API 26)** or higher.
+4. Run `./gradlew assembleDebug` or click **Run app** in Android Studio.</div>
+            </details>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <h2>Experience</h2>
+        
+        <div class="card">
+            <h3>Nblik - Deputy Operations Manager</h3>
+            <div class="date-location">
+                <span>May 2023 - Oct 2023 (6 Months)</span>
+            </div>
+            <ul>
+                <li>Managed a team of around 250 interns, overseeing their day-to-day tasks and challenges.</li>
+                <li>Organized meetings with cross-functional teams and participated in client interactions.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>The Dog Circle Community - Content Writing Intern</h3>
+            <div class="date-location">
+                <span>June 2023 - Aug 2023 (3 Months)</span>
+            </div>
+            <ul>
+                <li>Generated AI-based content for articles across various formats, including audio, video, photo, and text.</li>
+                <li>Wrote and optimized multiple articles for SEO to improve overall content visibility.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+        
+        <div class="card">
+            <h3>Vellore Institute of Technology (VIT)</h3>
+            <div class="date-location">
+                <span>Integrated Masters in Computer Science</span>
+                <span>Sep 2022 - Aug 2027</span>
+            </div>
+            <p><strong>CGPA:</strong> 7.2 | Vellore, Tamil Nadu</p>
+        </div>
+
+        <div class="card">
+            <h3>Adarsh Madhyamik Vidyalaya</h3>
+            <div class="date-location">
+                <span>Higher Secondary Education (Class XII)</span>
+                <span>July 2020 - Aug 2021</span>
+            </div>
+            <p><strong>Percentage:</strong> 86.2% | Nashik, Maharashtra</p>
+        </div>
+
+        <div class="card">
+            <h3>Kendriya Vidyalaya</h3>
+            <div class="date-location">
+                <span>Secondary Education (Class X - CBSE)</span>
+                <span>April 2018 - May 2019</span>
+            </div>
+            <p><strong>Percentage:</strong> 83% | Nashik, Maharashtra</p>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications">
+        <h2>Certifications</h2>
+        <div class="card">
+            <ul>
+                <li>Microsoft Azure AI Fundamentals (AI-900)</li>
+                <li>Anthropic Claude 101</li>
+                <li>Infosys Springboard: Database Management System-1</li>
+            </ul>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
